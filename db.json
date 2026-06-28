@@ -1,0 +1,258 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Classic Waffles",
+      "price": 95,
+      "description": "Crispy Golden Waffles with fresh cream",
+      "image": "images/Classic Waffles.jpg",
+      "category": "Breakfast"
+    },
+    {
+      "id": "2",
+      "name": "Croissant",
+      "price": 80,
+      "description": "Buttery & Flaky French Croissant",
+      "image": "images/croissant.jpg",
+      "category": "Breakfast"
+    },
+    {
+      "id": "3",
+      "name": "Chicken Salad Sandwich",
+      "price": 130,
+      "description": "Fresh Chicken Salad Sandwich",
+      "image": "images/sandwich.png",
+      "category": "Breakfast"
+    },
+    {
+      "id": "4",
+      "name": "Espresso",
+      "price": 60,
+      "description": "Strong & Rich Espresso Shot",
+      "image": "images/espresso.jpg",
+      "category": "Hot Drinks"
+    },
+    {
+      "id": "5",
+      "name": "Hot Latte",
+      "price": 75,
+      "description": "Warm Creamy Latte",
+      "image": "images/latte.jpg",
+      "category": "Hot Drinks"
+    },
+    {
+      "id": "6",
+      "name": "Flat White",
+      "price": 90,
+      "description": "Smooth Creamy Coffee",
+      "image": "images/flat white.jpg",
+      "category": "Hot Drinks"
+    },
+    {
+      "id": "7",
+      "name": "Iced Spanish Latte",
+      "price": 120,
+      "description": "Sweet Milky Iced Latte",
+      "image": "images/iced latte.jpg",
+      "category": "Cold Drinks"
+    },
+    {
+      "id": "8",
+      "name": "Iced Matcha",
+      "price": 140,
+      "description": "Refreshing Green Tea Latte",
+      "image": "images/matcha.jpg",
+      "category": "Cold Drinks"
+    },
+    {
+      "id": "9",
+      "name": "Bubble Tea",
+      "price": 140,
+      "description": "Chewy Sweet Boba Tea",
+      "image": "images/boba.jpg",
+      "category": "Cold Drinks"
+    },
+    {
+      "id": "10",
+      "name": "Butterscotch Cake",
+      "price": 120,
+      "description": "Sweet Creamy Butterscotch Cake",
+      "image": "images/Butterscotch Cake.jpg",
+      "category": "Desserts"
+    },
+    {
+      "id": "11",
+      "name": "Chocolate Cake",
+      "price": 150,
+      "description": "Rich Cocoa Chocolate Cake",
+      "image": "images/cake.jpg",
+      "category": "Desserts"
+    },
+    {
+      "id": "12",
+      "name": "Chocolate Icecream",
+      "price": 60,
+      "description": "Rich Chocolate Icecream Scoop",
+      "image": "images/Chocolate Icecream.jpg",
+      "category": "Desserts"
+    },
+    {
+      "id": "Q86Dm8CewIc",
+      "name": "Mocha Coffee",
+      "description": "Rich chocolate coffee with milk",
+      "price": 110,
+      "category": "Hot Drinks",
+      "image": "images/mocha.jpg"
+    }
+  ],
+  "orders": [
+    {
+      "id": "v--g1cW0pxs",
+      "date": "2026-05-02T17:24:18.699Z",
+      "items": [
+        {
+          "id": 2,
+          "name": "Croissant",
+          "price": 80,
+          "quantity": 3
+        }
+      ],
+      "subtotal": 240,
+      "tax": 19.2,
+      "total": 259.2
+    },
+    {
+      "id": "J3ePhxHQqYA",
+      "date": "2026-05-02T17:25:55.893Z",
+      "items": [
+        {
+          "id": 102,
+          "name": "Hot Latte",
+          "price": 75,
+          "quantity": 1
+        },
+        {
+          "id": 1,
+          "name": "Classic Waffles",
+          "price": 95,
+          "quantity": 1
+        },
+        {
+          "id": 6,
+          "name": "Flat White",
+          "price": 90,
+          "quantity": 1
+        },
+        {
+          "id": 7,
+          "name": "Iced Spanish Latte",
+          "price": 120,
+          "quantity": 1
+        }
+      ],
+      "subtotal": 380,
+      "tax": 30.400000000000002,
+      "total": 410.4
+    },
+    {
+      "id": "1qxG86eDWmA",
+      "date": "2026-05-02T17:37:05.970Z",
+      "items": [
+        {
+          "id": 3,
+          "name": "Chicken Salad Sandwich",
+          "price": 130,
+          "quantity": 1
+        },
+        {
+          "id": 2,
+          "name": "Croissant",
+          "price": 80,
+          "quantity": 1
+        },
+        {
+          "id": 4,
+          "name": "Espresso",
+          "price": 60,
+          "quantity": 1
+        }
+      ],
+      "subtotal": 270,
+      "tax": 21.6,
+      "total": 291.6
+    },
+    {
+      "id": "Lnw1eP0dM-8",
+      "date": "2026-05-20T21:56:19.507Z",
+      "items": [
+        {
+          "id": 1,
+          "name": "Classic Waffles",
+          "price": 95,
+          "quantity": 1
+        },
+        {
+          "id": 6,
+          "name": "Flat White",
+          "price": 90,
+          "quantity": 2
+        },
+        {
+          "id": 10,
+          "name": "Butterscotch Cake",
+          "price": 120,
+          "quantity": 1
+        }
+      ],
+      "subtotal": 395,
+      "tax": 31.6,
+      "total": 426.6
+    },
+    {
+      "id": "U1_CwLeOtKE",
+      "date": "2026-05-21T11:00:52.944Z",
+      "items": [
+        {
+          "id": 4,
+          "name": "Espresso",
+          "price": 60,
+          "quantity": 1
+        },
+        {
+          "id": 7,
+          "name": "Iced Spanish Latte",
+          "price": 120,
+          "quantity": 1
+        },
+        {
+          "id": 5,
+          "name": "Hot Latte",
+          "price": 75,
+          "quantity": 1
+        }
+      ],
+      "subtotal": 255,
+      "tax": 20.400000000000002,
+      "total": 275.4
+    }
+  ],
+  "messages": [
+    {
+      "name": "sondos yehia",
+      "email": "sondosyehia093@gmail.com",
+      "phone": "+20 10 23898698",
+      "message": "the cozy shop",
+      "date": "2026-05-02T17:59:15.924Z",
+      "id": "860ReUeEiqI"
+    },
+    {
+      "name": "yehia",
+      "email": "sondosyehia093@gmail.com",
+      "phone": "+20 10 23898698",
+      "message": "hello!",
+      "date": "2026-05-20T21:57:49.949Z",
+      "id": "KhJepIphkK4"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

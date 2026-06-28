@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Waffles",
+    "price": 95,
+    "description": "Crispy Golden Waffles with fresh cream",
+    "image": "images/Classic Waffles.jpg",
+    "category": "Breakfast"
+  },
+  {
+    "id": 2,
+    "name": "Croissant",
+    "price": 80,
+    "description": "Buttery & Flaky French Croissant",
+    "image": "images/croissant.jpg",
+    "category": "Breakfast"
+  },
+  {
+    "id": 3,
+    "name": "Chicken Salad Sandwich",
+    "price": 130,
+    "description": "Fresh Chicken Salad Sandwich",
+    "image": "images/sandwich.png",
+    "category": "Breakfast"
+  },
+  {
+    "id": 4,
+    "name": "Espresso",
+    "price": 60,
+    "description": "Strong & Rich Espresso Shot",
+    "image": "images/espresso.jpg",
+    "category": "Hot Drinks"
+  },
+  {
+    "id": 5,
+    "name": "Hot Latte",
+    "price": 75,
+    "description": "Warm Creamy Latte",
+    "image": "images/latte.jpg",
+    "category": "Hot Drinks"
+  },
+  {
+    "id": 6,
+    "name": "Flat White",
+    "price": 90,
+    "description": "Smooth Creamy Coffee",
+    "image": "images/flat white.jpg",
+    "category": "Hot Drinks"
+  },
+  {
+    "id": 7,
+    "name": "Iced Spanish Latte",
+    "price": 120,
+    "description": "Sweet Milky Iced Latte",
+    "image": "images/iced latte.jpg",
+    "category": "Cold Drinks"
+  },
+  {
+    "id": 8,
+    "name": "Iced Matcha",
+    "price": 140,
+    "description": "Refreshing Green Tea Latte",
+    "image": "images/matcha.jpg",
+    "category": "Cold Drinks"
+  },
+  {
+    "id": 9,
+    "name": "Bubble Tea",
+    "price": 140,
+    "description": "Chewy Sweet Boba Tea",
+    "image": "images/boba.jpg",
+    "category": "Cold Drinks"
+  },
+  {
+    "id": 10,
+    "name": "Butterscotch Cake",
+    "price": 120,
+    "description": "Sweet Creamy Butterscotch Cake",
+    "image": "images/Butterscotch Cake.jpg",
+    "category": "Desserts"
+  },
+  {
+    "id": 11,
+    "name": "Chocolate Cake",
+    "price": 150,
+    "description": "Rich Cocoa Chocolate Cake",
+    "image": "images/cake.jpg",
+    "category": "Desserts"
+  },
+  {
+    "id": 12,
+    "name": "Chocolate Icecream",
+    "price": 60,
+    "description": "Rich Chocolate Icecream Scoop",
+    "image": "images/Chocolate Icecream.jpg",
+    "category": "Desserts"
+  }
+]
